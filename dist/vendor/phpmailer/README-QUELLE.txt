@@ -1,5 +1,5 @@
-PHPMailer, Version 7.1.1, manuell besorgt von:
-https://github.com/PHPMailer/PHPMailer/tree/v7.1.1/src
+PHPMailer, Version 7.5.0, manuell besorgt von:
+https://github.com/PHPMailer/PHPMailer/tree/v7.5.0/src
 
 Nur die drei für den einfachen SMTP-Versand nötigen Dateien (Exception.php,
 PHPMailer.php, SMTP.php) – kein Composer nötig, läuft direkt so auf dem

@@ -98,6 +98,11 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     redirect_error('email');
 }
 
+// Längenbegrenzung: schützt vor übergroßen Spam-Payloads/Mail-Bombing.
+if (strlen($name) > 400 || strlen($email) > 254 || strlen($message) > 20000) { // Bytes (UTF-8), kein mbstring nötig
+    redirect_error('missing');
+}
+
 // Header-Injection verhindern: keine Zeilenumbrüche in Feldern zulassen.
 $name  = str_replace(["\r", "\n"], '', $name);
 $email = str_replace(["\r", "\n"], '', $email);
